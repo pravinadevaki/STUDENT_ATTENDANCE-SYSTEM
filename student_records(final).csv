@@ -1,0 +1,11 @@
+Student_ID,Name,Class,Section,Date,Attendance
+101,Alice,10A,A,01/03/2025,Present
+102,Bob,10A,A,01/03/2025,Absent
+103,Charlie,10B,B,01/03/2025,Present
+104,David,10B,B,01/03/2025,Present
+105,Ella,10C,C,01/03/2025,Absent
+106,Frank,10C,C,02/03/2025,Absent
+107,Grace,10A,A,02/03/2025,Present
+108,Hannah,10B,B,02/03/2025,Present
+109,Ian,10C,C,02/03/2025,Absent
+110,Jack,10A,A,02/03/2025,Present
